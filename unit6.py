@@ -113,3 +113,15 @@ while x < 5:
     print(x)
     x += 1
 
+
+# List Comprehension
+for x in range(10):
+    print(x)
+#prints numbers from 0 to 9
+
+#with list comprehension
+
+numbers = [x for x in range(10)]
+print(numbers)
+# List comprehension is a concise way to create lists. It consists of brackets containing an expression followed by a for clause, 
+# then zero or more for or if clauses. The result will be a new list resulting from evaluating the expression in the context of the for and if clauses which follow it.
